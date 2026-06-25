@@ -9,7 +9,7 @@
 <details> 
 <summary>$\large{\textsf{info}}$</summary>
 Lee + he/she + 20↑ + agender lesbian <br> 
-resident noriyuki utsugi guy. feel free to talk to me (but please whisper as im usually afk) <br> 
+I love signalis, rain world and coe among other things! feel free to talk to me (but please whisper as im usually afk) <br> 
 <br>
 -18 dni (obviously) <br>
 </details>
